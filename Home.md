@@ -1,3 +1,1 @@
-<script>
-window.location
-</script>
+#!/bin/bash
